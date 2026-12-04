@@ -135,7 +135,7 @@ export default function LoginPage() {
                         href="https://webmail.migadu.com/" 
                         target="_blank" 
                         rel="noopener noreferrer"
-                        className="text-[10px] font-black uppercase tracking-[0.2em] text-secondary hover:text-navy transition-colors bg-secondary/10 px-4 py-2 rounded-full border border-secondary/20"
+                        className="text-xs font-black uppercase tracking-[0.2em] text-secondary hover:text-navy transition-colors bg-secondary/10 px-4 py-2 rounded-full border border-secondary/20"
                     >
                         Web Email Server
                     </a>

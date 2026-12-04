@@ -133,6 +133,8 @@ export default function Events() {
                                         onClick={() => setSelectedEvent(event)}
                                     >
                                         <img
+                                            loading="lazy"
+                                            decoding="async"
                                             src={event.imageUrl || "https://images.unsplash.com/photo-1438232992991-995b7058bbb3?q=80&w=1000"}
                                             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                                             alt={event.title}
@@ -150,10 +152,10 @@ export default function Events() {
                                                 <span className="block text-lg lg:text-2xl font-black leading-none">
                                                     {isRange ? `${day}-${endDay}` : day}
                                                 </span>
-                                                <span className="text-[8px] lg:text-[10px] font-bold tracking-widest uppercase opacity-80">{monthShort}</span>
+                                                <span className="text-[10px] lg:text-xs font-bold tracking-widest uppercase opacity-80">{monthShort}</span>
                                             </div>
                                             {event.time && (
-                                                <div className="bg-white/10 backdrop-blur-xl border border-white/20 rounded-lg lg:rounded-xl px-2 lg:px-3 py-1 lg:py-1.5 flex items-center gap-1.5 lg:gap-2 text-white text-[10px] lg:text-xs font-bold">
+                                                <div className="bg-white/10 backdrop-blur-xl border border-white/20 rounded-lg lg:rounded-xl px-2 lg:px-3 py-1 lg:py-1.5 flex items-center gap-1.5 lg:gap-2 text-white text-xs font-bold">
                                                     <Clock className="w-3 lg:w-4 h-3 lg:h-4 text-secondary" />
                                                     {event.time}
                                                 </div>
@@ -172,22 +174,22 @@ export default function Events() {
                                                 <div>
                                                     <p className="font-bold text-navy/80 text-xs lg:text-sm italic uppercase tracking-tighter tabular-nums">
                                                         {event.location}
-                                                        {event.address && <span className="block text-[10px] lg:text-[11px] font-medium not-italic normal-case tracking-normal opacity-70">{event.address}</span>}
+                                                        {event.address && <span className="block text-xs font-medium not-italic normal-case tracking-normal opacity-70">{event.address}</span>}
                                                     </p>
-                                                    <p className="text-[9px] lg:text-[10px] font-bold uppercase tracking-widest opacity-50">{event.country || "ITALIA"}</p>
+                                                    <p className="text-[11px] lg:text-xs font-bold uppercase tracking-widest opacity-50">{event.country || "ITALIA"}</p>
                                                 </div>
                                             </div>
 
                                             {(event.phone || event.email) && (
                                                 <div className="space-y-2 pt-2">
                                                     {event.phone && (
-                                                        <a href={`tel:${event.phone}`} className="flex items-center gap-2 text-[10px] lg:text-xs font-bold text-navy/60 hover:text-secondary transition-colors">
+                                                        <a href={`tel:${event.phone}`} className="flex items-center gap-2 text-xs font-bold text-navy/60 hover:text-secondary transition-colors">
                                                             <Phone className="w-3.5 h-3.5 text-secondary" />
                                                             {event.phone}
                                                         </a>
                                                     )}
                                                     {event.email && (
-                                                        <a href={`mailto:${event.email}`} className="flex items-center gap-2 text-[10px] lg:text-xs font-bold text-navy/60 hover:text-secondary transition-colors truncate">
+                                                        <a href={`mailto:${event.email}`} className="flex items-center gap-2 text-xs font-bold text-navy/60 hover:text-secondary transition-colors truncate">
                                                             <Mail className="w-3.5 h-3.5 text-secondary" />
                                                             <span className="truncate">{event.email}</span>
                                                         </a>

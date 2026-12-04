@@ -387,7 +387,7 @@ export default function Dashboard() {
                             <h1 className="text-2xl md:text-4xl font-black text-navy uppercase tracking-tighter">
                                 {activeTab === 'events' ? 'Gestione Eventi' : activeTab === 'invitations' ? 'Richieste (Inbox)' : 'Contenuto Sito'}
                             </h1>
-                            <p className="text-slate-400 font-bold uppercase tracking-widest text-[10px] md:text-xs mt-1 md:mt-2">
+                            <p className="text-slate-400 font-bold uppercase tracking-widest text-[11px] md:text-xs mt-1 md:mt-2">
                                 {activeTab === 'events' ? 'Crea e modifica i prossimi appuntamenti' : activeTab === 'invitations' ? 'Gestisci le richieste di invito ricevute' : 'Modifica testi, foto e colori del sito'}
                             </p>
                         </div>
@@ -402,7 +402,7 @@ export default function Dashboard() {
                         {loading && <Loader2 className="w-5 h-5 text-navy animate-spin" />}
                         <div className="text-right">
                             <p className="font-black text-navy uppercase text-sm">{user?.email}</p>
-                            <p className="text-[10px] font-bold text-secondary uppercase tracking-widest">Amministratore</p>
+                            <p className="text-[11px] font-bold text-secondary uppercase tracking-widest">Amministratore</p>
                         </div>
                     </div>
                 </header>
@@ -421,7 +421,7 @@ export default function Dashboard() {
 
                                 <form onSubmit={handleSubmit} className="space-y-6">
                                     <div className="space-y-2">
-                                        <label htmlFor="title" className="text-[10px] font-bold uppercase tracking-widest text-slate-400 ml-4">Titolo Evento</label>
+                                        <label htmlFor="title" className="text-[11px] font-bold uppercase tracking-widest text-slate-400 ml-4">Titolo Evento</label>
                                         <input
                                             type="text"
                                             id="title"
@@ -436,7 +436,7 @@ export default function Dashboard() {
 
                                     <div className="grid grid-cols-2 gap-4">
                                         <div className="space-y-2">
-                                            <label htmlFor="date" className="text-[10px] font-bold uppercase tracking-widest text-slate-400 ml-4">Data Inizio</label>
+                                            <label htmlFor="date" className="text-[11px] font-bold uppercase tracking-widest text-slate-400 ml-4">Data Inizio</label>
                                             <input
                                                 type="date"
                                                 id="date"
@@ -448,7 +448,7 @@ export default function Dashboard() {
                                             />
                                         </div>
                                         <div className="space-y-2">
-                                            <label htmlFor="endDate" className="text-[10px] font-bold uppercase tracking-widest text-slate-400 ml-4">Data Fine (Opz.)</label>
+                                            <label htmlFor="endDate" className="text-[11px] font-bold uppercase tracking-widest text-slate-400 ml-4">Data Fine (Opz.)</label>
                                             <input
                                                 type="date"
                                                 id="endDate"
@@ -462,7 +462,7 @@ export default function Dashboard() {
 
                                     <div className="grid grid-cols-2 gap-4">
                                         <div className="space-y-2">
-                                            <label htmlFor="time" className="text-[10px] font-bold uppercase tracking-widest text-slate-400 ml-4">Ora</label>
+                                            <label htmlFor="time" className="text-[11px] font-bold uppercase tracking-widest text-slate-400 ml-4">Ora</label>
                                             <input
                                                 type="time"
                                                 id="time"
@@ -474,7 +474,7 @@ export default function Dashboard() {
                                             />
                                         </div>
                                         <div className="space-y-2">
-                                            <label htmlFor="country" className="text-[10px] font-bold uppercase tracking-widest text-slate-400 ml-4">Paese (Opz.)</label>
+                                            <label htmlFor="country" className="text-[11px] font-bold uppercase tracking-widest text-slate-400 ml-4">Paese (Opz.)</label>
                                             <input
                                                 type="text"
                                                 id="country"
@@ -489,7 +489,7 @@ export default function Dashboard() {
 
                                     <div className="grid grid-cols-2 gap-4">
                                         <div className="space-y-2">
-                                            <label htmlFor="location" className="text-[10px] font-bold uppercase tracking-widest text-slate-400 ml-4">Città</label>
+                                            <label htmlFor="location" className="text-[11px] font-bold uppercase tracking-widest text-slate-400 ml-4">Città</label>
                                             <input
                                                 type="text"
                                                 id="location"
@@ -502,7 +502,7 @@ export default function Dashboard() {
                                             />
                                         </div>
                                         <div className="space-y-2">
-                                            <label htmlFor="address" className="text-[10px] font-bold uppercase tracking-widest text-slate-400 ml-4">Indirizzo (Opz.)</label>
+                                            <label htmlFor="address" className="text-[11px] font-bold uppercase tracking-widest text-slate-400 ml-4">Indirizzo (Opz.)</label>
                                             <input
                                                 type="text"
                                                 id="address"
@@ -516,7 +516,7 @@ export default function Dashboard() {
                                     </div>
 
                                     <div className="space-y-2">
-                                        <label htmlFor="eventLink" className="text-[10px] font-bold uppercase tracking-widest text-slate-400 ml-4">Link Evento (Opzionale)</label>
+                                        <label htmlFor="eventLink" className="text-[11px] font-bold uppercase tracking-widest text-slate-400 ml-4">Link Evento (Opzionale)</label>
                                         <input
                                             type="url"
                                             id="eventLink"
@@ -530,7 +530,7 @@ export default function Dashboard() {
 
                                     <div className="grid grid-cols-2 gap-4">
                                         <div className="space-y-2">
-                                            <label htmlFor="phone" className="text-[10px] font-bold uppercase tracking-widest text-slate-400 ml-4">Telefono (Opzionale)</label>
+                                            <label htmlFor="phone" className="text-[11px] font-bold uppercase tracking-widest text-slate-400 ml-4">Telefono (Opzionale)</label>
                                             <input
                                                 type="tel"
                                                 id="phone"
@@ -542,7 +542,7 @@ export default function Dashboard() {
                                             />
                                         </div>
                                         <div className="space-y-2">
-                                            <label htmlFor="email" className="text-[10px] font-bold uppercase tracking-widest text-slate-400 ml-4">Email (Opzionale)</label>
+                                            <label htmlFor="email" className="text-[11px] font-bold uppercase tracking-widest text-slate-400 ml-4">Email (Opzionale)</label>
                                             <input
                                                 type="email"
                                                 id="email"
@@ -556,7 +556,7 @@ export default function Dashboard() {
                                     </div>
 
                                     <div className="space-y-2">
-                                        <label className="text-[10px] font-bold uppercase tracking-widest text-slate-400 ml-4">Immagine Evento</label>
+                                        <label className="text-[11px] font-bold uppercase tracking-widest text-slate-400 ml-4">Immagine Evento</label>
                                         <div className="relative group/upload">
                                             <input
                                                 type="file"
@@ -576,7 +576,7 @@ export default function Dashboard() {
                                                     <p className="text-xs font-black text-navy uppercase tracking-widest">
                                                         {imageFile ? imageFile.name : (editingId ? 'Cambia Immagine' : 'Carica Immagine')}
                                                     </p>
-                                                    <p className="text-[10px] font-bold text-slate-400 uppercase mt-1">PNG, JPG fino a 5MB</p>
+                                                    <p className="text-[11px] font-bold text-slate-400 uppercase mt-1">PNG, JPG fino a 5MB</p>
                                                 </div>
                                             </label>
                                         </div>
@@ -584,12 +584,12 @@ export default function Dashboard() {
                                         {status !== 'idle' && (
                                             <div className="mt-4 p-4 bg-navy rounded-2xl space-y-3">
                                                 <div className="flex justify-between items-center">
-                                                    <span className="text-[10px] font-black text-white uppercase tracking-widest flex items-center gap-2">
+                                                    <span className="text-[11px] font-black text-white uppercase tracking-widest flex items-center gap-2">
                                                         <Loader2 className="w-3 h-3 animate-spin text-secondary" />
                                                         {status === 'compressing' ? 'Ottimizzazione...' :
                                                             status === 'uploading' ? 'Caricamento...' : 'Salvataggio...'}
                                                     </span>
-                                                    <span className="text-[10px] font-black text-secondary">{Math.round(uploadProgress)}%</span>
+                                                    <span className="text-[11px] font-black text-secondary">{Math.round(uploadProgress)}%</span>
                                                 </div>
                                                 <div className="h-1.5 w-full bg-white/10 rounded-full overflow-hidden">
                                                     <div
@@ -606,7 +606,7 @@ export default function Dashboard() {
                                             <button
                                                 type="button"
                                                 onClick={resetForm}
-                                                className="flex-1 px-6 py-5 bg-slate-100 text-slate-600 font-black uppercase text-[10px] tracking-widest rounded-2xl hover:bg-slate-200 transition-all"
+                                                className="flex-1 px-6 py-5 bg-slate-100 text-slate-600 font-black uppercase text-[11px] tracking-widest rounded-2xl hover:bg-slate-200 transition-all"
                                             >
                                                 Annulla
                                             </button>
@@ -614,7 +614,7 @@ export default function Dashboard() {
                                         <button
                                             type="submit"
                                             disabled={creating || status !== 'idle'}
-                                            className="flex-[2] px-6 py-5 bg-navy text-white font-black uppercase text-[10px] tracking-widest rounded-2xl hover:bg-navy/90 disabled:opacity-50 disabled:cursor-not-allowed shadow-xl shadow-navy/20 transition-all"
+                                            className="flex-[2] px-6 py-5 bg-navy text-white font-black uppercase text-[11px] tracking-widest rounded-2xl hover:bg-navy/90 disabled:opacity-50 disabled:cursor-not-allowed shadow-xl shadow-navy/20 transition-all"
                                         >
                                             {creating ? 'In corso...' : (editingId ? 'Salva Modifiche' : 'Crea Evento')}
                                         </button>
@@ -653,7 +653,7 @@ export default function Dashboard() {
                                                 </div>
                                                 <div className="space-y-1">
                                                     <h4 className="font-black text-navy uppercase text-lg leading-tight">{event.title}</h4>
-                                                    <div className="flex flex-wrap items-center gap-4 text-[10px] font-bold text-slate-400 uppercase tracking-widest">
+                                                    <div className="flex flex-wrap items-center gap-4 text-[11px] font-bold text-slate-400 uppercase tracking-widest">
                                                         <span className="flex items-center gap-1.5">
                                                             <Calendar className="w-3.5 h-3.5 text-secondary" />
                                                             {new Date(event.date).toLocaleDateString('it-IT')}
@@ -741,26 +741,26 @@ export default function Dashboard() {
                                                 </div>
                                                 <div>
                                                     <h4 className="font-black text-navy uppercase text-xl leading-none">{invitation.church}</h4>
-                                                    <p className="text-[10px] font-black text-slate-400 uppercase tracking-widest mt-1.5">{invitation.name} • {invitation.email}</p>
+                                                    <p className="text-[11px] font-black text-slate-400 uppercase tracking-widest mt-1.5">{invitation.name} • {invitation.email}</p>
                                                 </div>
                                             </div>
                                             <div className="grid grid-cols-2 md:grid-cols-3 gap-6 pt-2">
                                                 <div className="space-y-1">
-                                                    <label className="text-[8px] font-bold uppercase tracking-widest text-slate-400 block">Periodo</label>
+                                                    <label className="text-[10px] font-bold uppercase tracking-widest text-slate-400 block">Periodo</label>
                                                     <p className="text-xs font-bold text-navy flex items-center gap-2">
                                                         <Calendar className="w-3.5 h-3.5 text-secondary" />
                                                         Dal {invitation.startDate} al {invitation.endDate}
                                                     </p>
                                                 </div>
                                                 <div className="space-y-1">
-                                                    <label className="text-[8px] font-bold uppercase tracking-widest text-slate-400 block">Luogo</label>
+                                                    <label className="text-[10px] font-bold uppercase tracking-widest text-slate-400 block">Luogo</label>
                                                     <p className="text-xs font-bold text-navy flex items-center gap-2">
                                                         <MapPin className="w-3.5 h-3.5 text-secondary" />
                                                         {invitation.location}
                                                     </p>
                                                 </div>
                                                 <div className="space-y-1">
-                                                    <label className="text-[8px] font-bold uppercase tracking-widest text-slate-400 block">Ricevuto il</label>
+                                                    <label className="text-[10px] font-bold uppercase tracking-widest text-slate-400 block">Ricevuto il</label>
                                                     <p className="text-xs font-medium text-slate-500">
                                                         {invitation.timestamp?.toDate ? invitation.timestamp.toDate().toLocaleDateString('it-IT') : 'Data non disponibile'}
                                                     </p>

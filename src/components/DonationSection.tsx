@@ -33,7 +33,7 @@ function PayPalDonateSection({ clientId }: { clientId: string }) {
                     <Heart className="w-5 h-5" />
                 </div>
                 <div>
-                    <p className="text-[10px] font-bold uppercase tracking-widest text-white/40">Donazione Online</p>
+                    <p className="text-xs font-bold uppercase tracking-widest text-white/40">Donazione Online</p>
                     <p className="text-sm font-bold text-white/90">Dona con PayPal</p>
                 </div>
             </div>
@@ -172,7 +172,7 @@ export default function DonationSection() {
                                             <detail.icon className="w-5 h-5" />
                                         </div>
                                         <div className="flex-1 space-y-1">
-                                            <p className="text-[10px] font-bold uppercase tracking-widest text-white/40">{detail.label}</p>
+                                            <p className="text-xs font-bold uppercase tracking-widest text-white/40">{detail.label}</p>
                                             <p className="text-sm sm:text-base font-bold text-white/90 whitespace-pre-line leading-relaxed">{detail.value}</p>
                                         </div>
                                         {detail.copyable && (
@@ -201,7 +201,7 @@ export default function DonationSection() {
                                                 initial={{ opacity: 0, y: 10 }}
                                                 animate={{ opacity: 1, y: 0 }}
                                                 exit={{ opacity: 0 }}
-                                                className="absolute -top-10 right-4 bg-secondary text-navy text-[10px] font-bold py-1 px-3 rounded-full shadow-lg"
+                                                className="absolute -top-10 right-4 bg-secondary text-navy text-xs font-bold py-1 px-3 rounded-full shadow-lg"
                                             >
                                                 Copiato!
                                             </motion.div>
@@ -216,7 +216,7 @@ export default function DonationSection() {
                         )}
 
                         <div className="pt-8 border-t border-white/5">
-                            <p className="text-white/40 text-[10px] lg:text-xs italic leading-relaxed text-center">
+                            <p className="text-white/40 text-xs italic leading-relaxed text-center">
                                 "La verità vi farà liberi" — Grazie alla vostra collaborazione, stiamo portando luce dove c'è oscurità.
                                 Ogni donazione tramite bonifico bancario viene utilizzata interamente per le attività del ministero e la diffusione del Vangelo.
                             </p>

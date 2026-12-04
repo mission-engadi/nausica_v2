@@ -37,7 +37,7 @@ function SectionCard({ title, children, defaultOpen = false }: { title: string; 
 }
 
 function FieldLabel({ children }: { children: React.ReactNode }) {
-    return <label className="block text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-1">{children}</label>;
+    return <label className="block text-[11px] font-bold uppercase tracking-widest text-slate-400 mb-1">{children}</label>;
 }
 
 function TextInput({ label, value, onChange, placeholder, multiline = false }: {
@@ -358,7 +358,7 @@ function DonationEditor() {
                         placeholder={hasPaypalSecret ? "•••••••• (salvata) — inserisci per sostituire" : "Inserisci la Secret Key"}
                         autoComplete="new-password"
                     />
-                    <p className="text-[10px] text-slate-400 mt-1">Lascia vuoto per mantenere il valore attuale.</p>
+                    <p className="text-[11px] text-slate-400 mt-1">Lascia vuoto per mantenere il valore attuale.</p>
                 </div>
             </div>
             <SaveButton saving={saving} onClick={save} />
@@ -405,7 +405,7 @@ function MissionEditor() {
             <p className="text-xs font-bold text-secondary uppercase tracking-widest pt-2">Quattro Schede</p>
             {form.cards.map((card, i) => (
                 <div key={i} className="p-4 bg-slate-50 rounded-2xl space-y-2">
-                    <p className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Scheda {i + 1}</p>
+                    <p className="text-[11px] font-bold uppercase tracking-widest text-slate-400">Scheda {i + 1}</p>
                     <input type="text" className="w-full bg-white border border-slate-200 rounded-xl px-3 py-2 text-navy text-sm focus:outline-none focus:border-secondary" placeholder="Titolo" value={card.title} onChange={(e) => updateCard(i, "title", e.target.value)} />
                     <textarea rows={2} className="w-full bg-white border border-slate-200 rounded-xl px-3 py-2 text-navy text-sm focus:outline-none focus:border-secondary" placeholder="Descrizione" value={card.desc} onChange={(e) => updateCard(i, "desc", e.target.value)} />
                 </div>
@@ -504,7 +504,7 @@ function BrandingEditor() {
 export default function ContentTab() {
     return (
         <div className="space-y-4 max-w-3xl">
-            <p className="text-slate-400 font-bold uppercase tracking-widest text-[10px] md:text-xs mb-6">
+            <p className="text-slate-400 font-bold uppercase tracking-widest text-[11px] md:text-xs mb-6">
                 Modifica testi, foto e colori del sito pubblico
             </p>
             <SectionCard title={SECTION_LABELS.hero} defaultOpen>

@@ -130,14 +130,14 @@ export default function InvitationForm() {
                                 className="p-4 lg:p-6 bg-slate-50 rounded-xl lg:rounded-2xl border border-slate-100 italic"
                             >
                                 <span className="text-secondary font-black block text-lg lg:text-2xl mb-0.5 lg:mb-1">Passione</span>
-                                <span className="text-[10px] lg:text-xs text-navy/40 font-bold uppercase tracking-widest">Per le anime</span>
+                                <span className="text-xs text-navy/40 font-bold uppercase tracking-widest">Per le anime</span>
                             </motion.div>
                             <motion.div
                                 whileHover={{ y: -5 }}
                                 className="p-4 lg:p-6 bg-slate-50 rounded-xl lg:rounded-2xl border border-slate-100 italic"
                             >
                                 <span className="text-secondary font-black block text-lg lg:text-2xl mb-0.5 lg:mb-1">Verità</span>
-                                <span className="text-[10px] lg:text-xs text-navy/40 font-bold uppercase tracking-widest">Senza compromessi</span>
+                                <span className="text-xs text-navy/40 font-bold uppercase tracking-widest">Senza compromessi</span>
                             </motion.div>
                         </div>
                     </motion.div>
@@ -152,7 +152,7 @@ export default function InvitationForm() {
                     >
                         <div className="grid sm:grid-cols-2 gap-4 lg:gap-6">
                             <div className="space-y-2">
-                                <label className="text-[10px] lg:text-xs font-bold uppercase tracking-widest text-white/40 ml-1">Nome Completo</label>
+                                <label className="text-xs font-bold uppercase tracking-widest text-white/40 ml-1">Nome Completo</label>
                                 <input
                                     required
                                     type="text"
@@ -163,7 +163,7 @@ export default function InvitationForm() {
                                 />
                             </div>
                             <div className="space-y-2">
-                                <label className="text-[10px] lg:text-xs font-bold uppercase tracking-widest text-white/40 ml-1">Email</label>
+                                <label className="text-xs font-bold uppercase tracking-widest text-white/40 ml-1">Email</label>
                                 <input
                                     required
                                     type="email"
@@ -176,7 +176,7 @@ export default function InvitationForm() {
                         </div>
 
                         <div className="space-y-2">
-                            <label className="text-[10px] lg:text-xs font-bold uppercase tracking-widest text-white/40 ml-1">Chiesa / Organizzazione</label>
+                            <label className="text-xs font-bold uppercase tracking-widest text-white/40 ml-1">Chiesa / Organizzazione</label>
                             <input
                                 required
                                 type="text"
@@ -189,7 +189,7 @@ export default function InvitationForm() {
 
                         <div className="grid sm:grid-cols-2 gap-4 lg:gap-6">
                             <div className="space-y-2">
-                                <label className="text-[10px] lg:text-xs font-bold uppercase tracking-widest text-white/40 ml-1">Da (Inizio)</label>
+                                <label className="text-xs font-bold uppercase tracking-widest text-white/40 ml-1">Da (Inizio)</label>
                                 <input
                                     required
                                     type="date"
@@ -200,7 +200,7 @@ export default function InvitationForm() {
                                 />
                             </div>
                             <div className="space-y-2">
-                                <label className="text-[10px] lg:text-xs font-bold uppercase tracking-widest text-white/40 ml-1">A (Fine)</label>
+                                <label className="text-xs font-bold uppercase tracking-widest text-white/40 ml-1">A (Fine)</label>
                                 <input
                                     required
                                     type="date"
@@ -213,7 +213,7 @@ export default function InvitationForm() {
                         </div>
 
                         <div className="space-y-2">
-                            <label className="text-[10px] lg:text-xs font-bold uppercase tracking-widest text-white/40 ml-1">Luogo / Città</label>
+                            <label className="text-xs font-bold uppercase tracking-widest text-white/40 ml-1">Luogo / Città</label>
                             <input
                                 required
                                 type="text"
