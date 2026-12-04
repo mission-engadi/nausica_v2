@@ -16,18 +16,18 @@ export default function Messaggi() {
     const content = useContentDoc("messaggi", DEFAULTS);
 
     return (
-        <section id="messaggi" className="py-24 bg-white overflow-hidden">
-            <div className="max-w-7xl mx-auto px-8">
+        <section id="messaggi" className="py-16 md:py-24 bg-white overflow-hidden">
+            <div className="max-w-7xl mx-auto px-6 md:px-8">
                 <motion.div
                     initial={{ opacity: 0, y: 30 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.8 }}
-                    className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16"
+                    className="flex flex-col md:flex-row md:items-end justify-between gap-6 md:gap-8 mb-10 md:mb-16"
                 >
-                    <div className="space-y-4">
-                        <h2 className="text-5xl font-black text-navy uppercase tracking-tighter">Messaggi Che <span className="text-secondary">Trasformano</span></h2>
-                        <p className="text-slate-500 max-w-lg">
+                    <div className="space-y-2 md:space-y-4 text-center md:text-left">
+                        <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-navy uppercase tracking-tighter">Messaggi Che <span className="text-secondary">Trasformano</span></h2>
+                        <p className="text-xs md:text-base text-slate-500 max-w-lg mx-auto md:mx-0">
                             Guarda le testimonianze e i messaggi di fede che stanno accendendo il risveglio in tutta Europa.
                         </p>
                     </div>
@@ -35,11 +35,11 @@ export default function Messaggi() {
                         href="https://www.youtube.com/@nausicadellavalle-tv6794"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-navy font-bold flex items-center gap-2 group"
+                        className="text-navy font-bold flex items-center justify-center md:justify-start gap-2 group text-sm md:text-base"
                     >
                         Vedi tutti i messaggi
-                        <div className="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center group-hover:bg-navy group-hover:text-white transition-all">
-                            <Play className="w-3 h-3 fill-current" />
+                        <div className="w-7 h-7 md:w-8 md:h-8 rounded-full bg-slate-100 flex items-center justify-center group-hover:bg-navy group-hover:text-white transition-all">
+                            <Play className="w-2.5 h-2.5 md:w-3 md:h-3 fill-current" />
                         </div>
                     </a>
                 </motion.div>
