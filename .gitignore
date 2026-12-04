@@ -60,6 +60,7 @@ AGENTS.md
 # Local admin tutorial material (screenshots, audio, generator scripts)
 /admin-tutorial/
 /admin-tutorial-hf/
-/scripts/
+/scripts/*
+!/scripts/deploy.sh
 /admin-login.png
 .npmrc

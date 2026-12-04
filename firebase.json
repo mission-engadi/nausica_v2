@@ -33,6 +33,10 @@
       "eslint.config.mjs",
       "next.config.ts"
     ],
+    "frameworksBackend": {
+      "region": "us-central1",
+      "secrets": ["TURNSTILE_SECRET_KEY", "EMAIL_USER", "EMAIL_PASS"]
+    },
     "cleanUrls": true,
     "trailingSlash": false,
     "headers": [

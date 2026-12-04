@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "deploy": "rm -rf .next/dev .next/cache .firebase && firebase deploy",
+    "deploy": "bash scripts/deploy.sh",
     "test": "vitest run",
     "test:watch": "vitest"
   },
