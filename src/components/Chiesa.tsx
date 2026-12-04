@@ -6,8 +6,8 @@ import { MapPin, Users } from "lucide-react";
 import { useContentDoc } from "@/lib/useContentDoc";
 
 const DEFAULTS = {
-    gallery: ["/images/chiesa-new-1.jpg", "/images/chiesa-new-2.jpg"],
-    logoUrl: "/images/chiesa-logo.jpg",
+    gallery: ["/images/chiesa-new-1.webp", "/images/chiesa-new-2.webp"],
+    logoUrl: "/images/chiesa-logo.webp",
     description: "Una comunità vibrante dedicata a portare il messaggio di Cristo a ogni nazione. Sotto la guida dell'Apostolo Giovanni e della Pastora Lia Collura, la nostra chiesa è un luogo di risveglio, guarigione e trasformazione.",
 };
 

@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 import { useContentDoc } from "@/lib/useContentDoc";
 
 const DEFAULTS = {
-    coverUrl: "/images/libro-cover.jpg",
+    coverUrl: "/images/libro-cover.webp",
     subtitle: '"La verità mi ha resa libera" - Scopri la potente testimonianza di Nausica della Valle e come la luce di Dio può trasformare ogni oscurità in una nuova vita di libertà.',
 };
 

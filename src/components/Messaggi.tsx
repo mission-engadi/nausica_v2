@@ -58,6 +58,8 @@ export default function Messaggi() {
                             className="group relative aspect-video bg-slate-200 rounded-[32px] overflow-hidden shadow-2xl block"
                         >
                             <img
+                                loading="lazy"
+                                decoding="async"
                                 src={`https://img.youtube.com/vi/${video.id}/hqdefault.jpg`}
                                 alt={video.title}
                                 className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"

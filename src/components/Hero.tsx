@@ -7,7 +7,7 @@ import { motion } from "framer-motion";
 import { useContentDoc } from "@/lib/useContentDoc";
 
 const DEFAULTS = {
-    photoUrl: "/images/hero-frame-main.jpg",
+    photoUrl: "/images/hero-frame-main.webp",
     headline: "MINISTERIO APOSTOLICO EVANGELISTICO DI",
     subheadline: "NAUSICA DELLA VALLE",
     subtitle: "Messaggi di fede potenti che accendono il fuoco dello Spirito Santo e liberano le vite. La verità che spezza le catene.",
