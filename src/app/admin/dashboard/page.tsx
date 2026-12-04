@@ -49,20 +49,6 @@ export default function Dashboard() {
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
     const router = useRouter();
 
-    useEffect(() => {
-        const unsub = onAuthStateChanged(auth, (u) => {
-            if (!u) {
-                router.push("/admin/login");
-            } else {
-                setUser(u);
-                fetchEvents();
-                fetchInvitations();
-                setAuthChecking(false);
-            }
-        });
-        return () => unsub();
-    }, [router]);
-
     const fetchEvents = async () => {
         try {
             const q = query(collection(db, "events"), orderBy("date", "desc"));
@@ -115,6 +101,20 @@ export default function Dashboard() {
             }
         }
     };
+
+    useEffect(() => {
+        const unsub = onAuthStateChanged(auth, (u) => {
+            if (!u) {
+                router.push("/admin/login");
+            } else {
+                setUser(u);
+                fetchEvents();
+                fetchInvitations();
+                setAuthChecking(false);
+            }
+        });
+        return () => unsub();
+    }, [router]);
 
     const handleEdit = (event: SiteEvent) => {
         setEditingId(event.id);
