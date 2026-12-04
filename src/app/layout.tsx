@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://nausicadellavalle.org"),
   title: "Nausica della Valle | Ministero Apostolico",
   description: "Sito ufficiale del Ministero Apostolico di Nausica della Valle. Messaggi di fede, agenda eventi e risorse spirituali.",
   openGraph: {
