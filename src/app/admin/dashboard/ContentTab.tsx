@@ -37,7 +37,7 @@ function SectionCard({ title, children, defaultOpen = false }: { title: string; 
 }
 
 function FieldLabel({ children }: { children: React.ReactNode }) {
-    return <label className="block text-[11px] font-bold uppercase tracking-widest text-slate-400 mb-1">{children}</label>;
+    return <label className="block text-xs font-bold uppercase tracking-widest text-slate-500 mb-1">{children}</label>;
 }
 
 function TextInput({ label, value, onChange, placeholder, multiline = false }: {
@@ -191,7 +191,7 @@ function MessaggiEditor() {
 
     return (
         <div className="space-y-4">
-            <p className="text-xs text-slate-400">Inserisci l'ID del video YouTube (es. da youtube.com/watch?v=<b>jIyVKkUjoj0</b>)</p>
+            <p className="text-xs text-slate-500">Inserisci l'ID del video YouTube (es. da youtube.com/watch?v=<b>jIyVKkUjoj0</b>)</p>
             {videos.map((v, i) => (
                 <div key={i} className="flex gap-2 items-start">
                     <div className="flex-1 space-y-2">
@@ -346,7 +346,7 @@ function DonationEditor() {
 
             <div className="pt-2 border-t border-slate-100 space-y-4">
                 <p className="text-xs font-bold text-secondary uppercase tracking-widest">PayPal</p>
-                <p className="text-xs text-slate-400">Inserisci le credenziali PayPal per abilitare il pulsante di donazione online. Puoi trovarle nel tuo account PayPal Developer.</p>
+                <p className="text-xs text-slate-500">Inserisci le credenziali PayPal per abilitare il pulsante di donazione online. Puoi trovarle nel tuo account PayPal Developer.</p>
                 <TextInput label="PayPal Client ID (pubblico)" value={form.paypalClientId} onChange={(v) => setForm((f) => ({ ...f, paypalClientId: v }))} placeholder="AaBbCc..." />
                 <div>
                     <FieldLabel>PayPal Secret Key (privato)</FieldLabel>
@@ -358,7 +358,7 @@ function DonationEditor() {
                         placeholder={hasPaypalSecret ? "•••••••• (salvata) — inserisci per sostituire" : "Inserisci la Secret Key"}
                         autoComplete="new-password"
                     />
-                    <p className="text-[11px] text-slate-400 mt-1">Lascia vuoto per mantenere il valore attuale.</p>
+                    <p className="text-xs text-slate-500 mt-1">Lascia vuoto per mantenere il valore attuale.</p>
                 </div>
             </div>
             <SaveButton saving={saving} onClick={save} />
@@ -405,7 +405,7 @@ function MissionEditor() {
             <p className="text-xs font-bold text-secondary uppercase tracking-widest pt-2">Quattro Schede</p>
             {form.cards.map((card, i) => (
                 <div key={i} className="p-4 bg-slate-50 rounded-2xl space-y-2">
-                    <p className="text-[11px] font-bold uppercase tracking-widest text-slate-400">Scheda {i + 1}</p>
+                    <p className="text-xs font-bold uppercase tracking-widest text-slate-500">Scheda {i + 1}</p>
                     <input type="text" className="w-full bg-white border border-slate-200 rounded-xl px-3 py-2 text-navy text-sm focus:outline-none focus:border-secondary" placeholder="Titolo" value={card.title} onChange={(e) => updateCard(i, "title", e.target.value)} />
                     <textarea rows={2} className="w-full bg-white border border-slate-200 rounded-xl px-3 py-2 text-navy text-sm focus:outline-none focus:border-secondary" placeholder="Descrizione" value={card.desc} onChange={(e) => updateCard(i, "desc", e.target.value)} />
                 </div>
@@ -467,7 +467,7 @@ function BrandingEditor() {
 
     return (
         <div className="space-y-6">
-            <p className="text-xs text-slate-400">Cambia i colori principali del sito. Le modifiche saranno visibili ai visitatori al prossimo caricamento della pagina.</p>
+            <p className="text-xs text-slate-500">Cambia i colori principali del sito. Le modifiche saranno visibili ai visitatori al prossimo caricamento della pagina.</p>
             <div className="grid grid-cols-2 gap-4">
                 <div>
                     <FieldLabel>Colore Primario (Navy)</FieldLabel>
@@ -491,7 +491,7 @@ function BrandingEditor() {
             <button
                 type="button"
                 onClick={() => setForm({ primaryColor: "#0f172a", secondaryColor: "#f59e0b" })}
-                className="text-xs text-slate-400 hover:text-red-500 transition-colors"
+                className="text-xs text-slate-500 hover:text-red-500 transition-colors"
             >
                 Ripristina valori originali
             </button>
@@ -504,7 +504,7 @@ function BrandingEditor() {
 export default function ContentTab() {
     return (
         <div className="space-y-4 max-w-3xl">
-            <p className="text-slate-400 font-bold uppercase tracking-widest text-[11px] md:text-xs mb-6">
+            <p className="text-slate-500 font-bold uppercase tracking-widest text-xs md:text-sm mb-6">
                 Modifica testi, foto e colori del sito pubblico
             </p>
             <SectionCard title={SECTION_LABELS.hero} defaultOpen>
